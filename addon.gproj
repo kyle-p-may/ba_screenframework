@@ -1,0 +1,8 @@
+GameProject {
+ ID "BAScreenFramework"
+ GUID "65ED5987903D8618"
+ TITLE "BA_ScreenFramework"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}
